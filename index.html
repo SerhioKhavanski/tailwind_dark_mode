@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/tailwind_dark_mode/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tailwind</title>
+    <script type="module" crossorigin src="/tailwind_dark_mode/assets/index-B6f6CQPF.js"></script>
+    <link rel="stylesheet" crossorigin href="/tailwind_dark_mode/assets/index-C7Rf9zKi.css">
+  </head>
+  <body>
+    <div class="min-h-screen bg-gradient-to-br from-gray-200 dark:from-gray-900 via-gray-300 dark:via-gray-800 to-sky-200 dark:to-black dark:text-white flex flex-col">
+      <header class="flex justify-between items-center px-8 py-4 bg-sky-500/5 dark:bg-white/5 backdrop-blur-md border-b border-white/10">
+        <h1 class="text-xl font-bold">Мой сайт</h1>
+        <nav>
+          <ul class="flex gap-6">
+            <li><a class="hover:text-blue-400 transition" href="#">Главная</a></li>
+            <li><a class="hover:text-blue-400 transition" href="#">О нас</a></li>
+            <li><a class="hover:text-blue-400 transition" href="#">Контакты</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <section class="text-center py-20 px-4">
+          <h2 class="text-4xl font-bold mb-4">Добро пожаловать</h2>
+          <p class="text-gray-900 dark:text-gray-400 mb-6" >Создаём сайт на Tailwind</p>
+          <button onclick="swithTheme()" type="button" class="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 px-6 py-3 rounded-lg transition">Переключить тему</button>
+        </section>
+
+        <section class="flex justify-center gap-6 px-6 flex-wrap pb-16">
+          <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl border border-white/20 hover:scale-105 hover:border-blue-400 transition w-64" >
+            <h3 class="text-lg font-bold mb-2">Проекты</h3>
+            <p class="text-gray-900 dark:text-gray-300">Создаём красивые сайты</p>
+          </div>
+
+            <div class="bg-white/10 baswithThemeckdrop-blur-lg p-6 rounded-xl border border-white/20 hover:scale-105 hover:border-blue-400 transition w-64" >
+            <h3 class="text-lg font-bold mb-2">Проекты</h3>
+            <p class="text-gray-900 dark:text-gray-300">Создаём красивые сайты</p>
+          </div>
+
+
+            <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl border border-white/20 hover:scale-105 hover:border-blue-400 transition w-64" >
+            <h3 class="text-lg font-bold mb-2">Проекты</h3>
+            <p class="text-gray-900 dark:text-gray-300">Создаём красивые сайты</p>
+          </div>
+        </section>
+      </main>
+      <footer class="mt-auto text-center py-6 bg-white/5 backdrop-blur-md border-t border-white/10 text-gray-600 dark:text-gray-400">
+        &copy; 2026 Мой сайт. Все права защищены.
+      </footer>
+    </div>
+
+    <script>
+      function swithTheme() {
+        document.documentElement.classList.toggle('dark')
+      }
+    </script>
+    
+  </body>
+</html>
